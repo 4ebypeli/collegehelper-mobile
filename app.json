@@ -1,0 +1,22 @@
+{
+  "expo": {
+    "name": "CollegeHelper",
+    "slug": "collegehelper",
+    "scheme": "collegehelper",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "newArchEnabled": true,
+    "plugins": ["expo-router", "expo-sqlite"],
+    "android": {
+      "package": "kz.collegehelper.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#0B0D12"
+      }
+    },
+    "ios": {
+      "bundleIdentifier": "kz.collegehelper.app",
+      "supportsTablet": true
+    }
+  }
+}
